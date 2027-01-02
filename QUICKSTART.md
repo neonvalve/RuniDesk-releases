@@ -10,14 +10,14 @@
 
 Если компьютер не найден, сверьте ID и проверьте, что удалённый компьютер включён, RuniDesk запущен и приём включён. Если вход отклонён, уточните текущий код или пароль. При проблемах с управлением проверьте, разрешён ли ввод с клавиатуры и мыши. [Если соединение не проходит](https://runidesk.ru/remote-support#troubleshooting).
 
-[Как помочь пользователю 1С удалённо](https://runidesk.ru/support-1c) · [Последний выпуск на GitHub](https://github.com/neonvalve/RuniDesk-releases/releases/latest).
+[Как проверить пустой отчёт в 1С удалённо](https://runidesk.ru/support-1c) · [Последний выпуск на GitHub](https://github.com/neonvalve/RuniDesk-releases/releases/latest).
 
 ## Getting started
 
 1. **On the computer that needs help**, open RuniDesk and turn on **Allow connections** on the **Receive help** tab. On Ubuntu or Debian, keep the desktop session open. [Download RuniDesk for Windows](https://runidesk.com/en/windows) · [RuniDesk for Linux](https://runidesk.com/en/linux).
 2. **Share the details for one-time support.** Use a trusted channel to send your helper the ID and the temporary RuniDesk code on Windows or the password for the current run on Linux. Keep your permanent password private.
 3. **On the helper’s computer**, enter the ID on the **Connect** tab in the app or in the form on the website. Select **Connect** and enter the code or password when prompted. If a consent prompt appears, the person at the remote computer accepts it. [Connect in your browser](https://runidesk.com/en/#demo) · [Connect to a computer from a browser](https://runidesk.com/en/remote-support#browser).
-4. **To transfer a file**, ask the remote user to allow file transfers, then open the file tools in the session. To send a file, choose the local file and its destination folder on the remote computer. To download a file, select the remote file in the session. [File transfer between Windows and Linux](https://runidesk.com/en/file-transfer).
+4. **To transfer a file**, ask the remote user to allow file transfers, then open the file tools in the session. To send a file, choose the local file and its destination folder on the remote computer. To download a file, select the remote file in the session. [Transfer files between Windows and Linux](https://runidesk.com/en/file-transfer).
 5. **When you’re done**, select **End session** or close the connection tab. On the remote computer, turn off incoming connections if you don’t expect anyone else to connect.
 
 If the computer is unavailable, double-check the ID and make sure the remote computer is on, RuniDesk is open, and incoming connections are enabled. If the code is rejected, ask for the current code or password. If you can see the screen but can’t control it, check whether the remote user allowed keyboard and mouse input. [If the connection fails](https://runidesk.com/en/remote-support#troubleshooting).
@@ -40,28 +40,40 @@ If the computer is unavailable, double-check the ID and make sure the remote com
 
 ## Практические инструкции / How-to guides
 
-| Язык / Language | 1C:Enterprise | Windows ↔ Linux |
+| Язык / Language | 1С / 1C:Enterprise | Windows ↔ Linux |
 | --- | --- | --- |
-| Русский | [Поддержка 1С](https://runidesk.ru/support-1c) | [Передача файлов](https://runidesk.ru/file-transfer) |
-| English | [1C:Enterprise support](https://runidesk.com/en/support-1c) | [File transfer](https://runidesk.com/en/file-transfer) |
-| Deutsch | [Support für 1C:Enterprise](https://runidesk.com/de/support-1c) | [Dateiübertragung](https://runidesk.com/de/file-transfer) |
-| Español | [Asistencia para 1C:Enterprise](https://runidesk.com/es/support-1c) | [Transferencia de archivos](https://runidesk.com/es/file-transfer) |
-| Français | [Assistance 1C:Enterprise](https://runidesk.com/fr/support-1c) | [Transfert de fichiers](https://runidesk.com/fr/file-transfer) |
-| Italiano | [Assistenza per 1C:Enterprise](https://runidesk.com/it/support-1c) | [Trasferimento di file](https://runidesk.com/it/file-transfer) |
-| 日本語 | [1C:Enterprise のサポート](https://runidesk.com/ja/support-1c) | [ファイル転送](https://runidesk.com/ja/file-transfer) |
-| 한국어 | [1C:Enterprise 지원](https://runidesk.com/ko/support-1c) | [파일 전송](https://runidesk.com/ko/file-transfer) |
-| 简体中文 | [1C:Enterprise 支持](https://runidesk.com/zh/support-1c) | [文件传输](https://runidesk.com/zh/file-transfer) |
+| Русский | [Проверить пустой отчёт в 1С](https://runidesk.ru/support-1c) | [Передать файлы в удалённом сеансе](https://runidesk.ru/file-transfer) |
+| English | [Troubleshoot a blank report](https://runidesk.com/en/support-1c) | [Transfer files in the app or browser](https://runidesk.com/en/file-transfer) |
+| Deutsch | [Leeren Bericht prüfen](https://runidesk.com/de/support-1c) | [Dateien per App oder Browser übertragen](https://runidesk.com/de/file-transfer) |
+| Español | [Revisar un informe vacío](https://runidesk.com/es/support-1c) | [Transferir archivos por escritorio remoto](https://runidesk.com/es/file-transfer) |
+| Français | [Diagnostiquer un rapport vide](https://runidesk.com/fr/support-1c) | [Transférer des fichiers à distance](https://runidesk.com/fr/file-transfer) |
+| Italiano | [Verificare un report vuoto](https://runidesk.com/it/support-1c) | [Trasferire file da remoto](https://runidesk.com/it/file-transfer) |
+| 日本語 | [空の会計レポートを調べる](https://runidesk.com/ja/support-1c) | [リモート接続でファイルを転送](https://runidesk.com/ja/file-transfer) |
+| 한국어 | [빈 회계 보고서 확인](https://runidesk.com/ko/support-1c) | [원격으로 파일 전송](https://runidesk.com/ko/file-transfer) |
+| 简体中文 | [排查空报表](https://runidesk.com/zh/support-1c) | [通过远程桌面传输文件](https://runidesk.com/zh/file-transfer) |
 
 ## Сравнения / Comparisons
 
-| Язык / Language | AnyDesk | TeamViewer | RustDesk | GoDesk |
-| --- | --- | --- | --- | --- |
-| Русский | [Альтернатива AnyDesk](https://runidesk.ru/anydesk-alternative) | [Альтернатива TeamViewer](https://runidesk.ru/teamviewer-alternative) | [Альтернатива RustDesk](https://runidesk.ru/rustdesk-alternative) | [Альтернатива GoDesk](https://runidesk.ru/godesk-alternative) |
-| English | [AnyDesk alternative](https://runidesk.com/en/anydesk-alternative) | [TeamViewer alternative](https://runidesk.com/en/teamviewer-alternative) | [RustDesk alternative](https://runidesk.com/en/rustdesk-alternative) | [GoDesk alternative](https://runidesk.com/en/godesk-alternative) |
-| Deutsch | [AnyDesk-Alternative](https://runidesk.com/de/anydesk-alternative) | [TeamViewer-Alternative](https://runidesk.com/de/teamviewer-alternative) | [RustDesk-Alternative](https://runidesk.com/de/rustdesk-alternative) | [GoDesk-Alternative](https://runidesk.com/de/godesk-alternative) |
-| Español | [Alternativa a AnyDesk](https://runidesk.com/es/anydesk-alternative) | [Alternativa a TeamViewer](https://runidesk.com/es/teamviewer-alternative) | [Alternativa a RustDesk](https://runidesk.com/es/rustdesk-alternative) | [Alternativa a GoDesk](https://runidesk.com/es/godesk-alternative) |
-| Français | [Alternative à AnyDesk](https://runidesk.com/fr/anydesk-alternative) | [Alternative à TeamViewer](https://runidesk.com/fr/teamviewer-alternative) | [Alternative à RustDesk](https://runidesk.com/fr/rustdesk-alternative) | [Alternative à GoDesk](https://runidesk.com/fr/godesk-alternative) |
-| Italiano | [Alternativa ad AnyDesk](https://runidesk.com/it/anydesk-alternative) | [Alternativa a TeamViewer](https://runidesk.com/it/teamviewer-alternative) | [Alternativa a RustDesk](https://runidesk.com/it/rustdesk-alternative) | [Alternativa a GoDesk](https://runidesk.com/it/godesk-alternative) |
-| 日本語 | [AnyDesk の代替](https://runidesk.com/ja/anydesk-alternative) | [TeamViewer の代替](https://runidesk.com/ja/teamviewer-alternative) | [RustDesk の代替](https://runidesk.com/ja/rustdesk-alternative) | [GoDesk の代替](https://runidesk.com/ja/godesk-alternative) |
-| 한국어 | [AnyDesk 대체 프로그램](https://runidesk.com/ko/anydesk-alternative) | [TeamViewer 대체 프로그램](https://runidesk.com/ko/teamviewer-alternative) | [RustDesk 대체 프로그램](https://runidesk.com/ko/rustdesk-alternative) | [GoDesk 대체 프로그램](https://runidesk.com/ko/godesk-alternative) |
-| 简体中文 | [AnyDesk 替代方案](https://runidesk.com/zh/anydesk-alternative) | [TeamViewer 替代方案](https://runidesk.com/zh/teamviewer-alternative) | [RustDesk 替代方案](https://runidesk.com/zh/rustdesk-alternative) | [GoDesk 替代方案](https://runidesk.com/zh/godesk-alternative) |
+| Язык / Language | AnyDesk | TeamViewer |
+| --- | --- | --- |
+| Русский | [Помощь близким и доступ к рабочему ПК](https://runidesk.ru/anydesk-alternative) | [Поддержка ПК и мобильных устройств](https://runidesk.ru/teamviewer-alternative) |
+| English | [Personal and business access](https://runidesk.com/en/anydesk-alternative) | [PC support and mobile QuickSupport](https://runidesk.com/en/teamviewer-alternative) |
+| Deutsch | [Private und berufliche Nutzung](https://runidesk.com/de/anydesk-alternative) | [PC-Fernwartung und QuickSupport](https://runidesk.com/de/teamviewer-alternative) |
+| Español | [Uso personal y profesional](https://runidesk.com/es/anydesk-alternative) | [Asistencia en PC y QuickSupport](https://runidesk.com/es/teamviewer-alternative) |
+| Français | [Usage personnel et professionnel](https://runidesk.com/fr/anydesk-alternative) | [Assistance sur PC et QuickSupport](https://runidesk.com/fr/teamviewer-alternative) |
+| Italiano | [Uso personale e professionale](https://runidesk.com/it/anydesk-alternative) | [Assistenza su PC e QuickSupport](https://runidesk.com/it/teamviewer-alternative) |
+| 日本語 | [個人利用と業務利用](https://runidesk.com/ja/anydesk-alternative) | [PC とモバイル端末のサポート](https://runidesk.com/ja/teamviewer-alternative) |
+| 한국어 | [무료 이용 조건과 연결 방식](https://runidesk.com/ko/anydesk-alternative) | [PC와 모바일 기기 지원](https://runidesk.com/ko/teamviewer-alternative) |
+| 简体中文 | [免费使用条件与连接方式](https://runidesk.com/zh/anydesk-alternative) | [电脑远程协助与移动端 QuickSupport](https://runidesk.com/zh/teamviewer-alternative) |
+
+| Язык / Language | RustDesk | GoDesk |
+| --- | --- | --- |
+| Русский | [Свой сервер или доступ из браузера](https://runidesk.ru/rustdesk-alternative) | [Лимиты бесплатных тарифов](https://runidesk.ru/godesk-alternative) |
+| English | [Self-hosting or browser access](https://runidesk.com/en/rustdesk-alternative) | [Free plan limits](https://runidesk.com/en/godesk-alternative) |
+| Deutsch | [Eigener Server oder Browserzugriff](https://runidesk.com/de/rustdesk-alternative) | [Grenzen der kostenlosen Tarife](https://runidesk.com/de/godesk-alternative) |
+| Español | [Servidor propio o acceso por navegador](https://runidesk.com/es/rustdesk-alternative) | [Límites de los planes gratuitos](https://runidesk.com/es/godesk-alternative) |
+| Français | [Serveur auto-hébergé ou accès par navigateur](https://runidesk.com/fr/rustdesk-alternative) | [Limites des offres gratuites](https://runidesk.com/fr/godesk-alternative) |
+| Italiano | [Server proprio o accesso da browser](https://runidesk.com/it/rustdesk-alternative) | [Limiti dei piani gratuiti](https://runidesk.com/it/godesk-alternative) |
+| 日本語 | [自前サーバーとブラウザー接続](https://runidesk.com/ja/rustdesk-alternative) | [無料プランの上限](https://runidesk.com/ja/godesk-alternative) |
+| 한국어 | [자체 서버와 브라우저 연결](https://runidesk.com/ko/rustdesk-alternative) | [무료 요금제 한도](https://runidesk.com/ko/godesk-alternative) |
+| 简体中文 | [自建服务器与浏览器连接](https://runidesk.com/zh/rustdesk-alternative) | [免费套餐限制](https://runidesk.com/zh/godesk-alternative) |
